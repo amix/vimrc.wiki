@@ -7,3 +7,5 @@ imap <C-J> <esc>a<Plug>snipMateNextOrTrigger
 smap <C-J> <Plug>snipMateNextOrTrigger 
 
 ```
+
+Ref: https://github.com/Valloric/YouCompleteMe/issues/47#issuecomment-20529309
